@@ -1,0 +1,58 @@
+= Devon IDE
+Jörg Hohwiller <joerg.hohwiller@capgemini.com>
+
+[preface]
+== Introduction
+http://devonfw.com[devonfw] provides a solution 
+to building applications which combine best-in-class frameworks and libraries 
+as well as industry proven practices and code conventions.
+It massively speeds up development, reduces risks and helps you to deliver better results.
+
+This document contains the instructions for the tool to setup and maintain the integrated development 
+environment (IDE).
+
+:toc:
+
+:leveloffset: 1
+
+include::features[]
+
+<<<<
+
+include::guide-usage[]
+
+:leveloffset: 0
+
+<<<<
+
+== Packages
+:leveloffset: 2
+
+include::guide-script-package[]
+
+<<<<
+
+include::guide-settings[]
+
+<<<<
+
+include::guide-software-package[]
+
+:leveloffset: 0
+
+<<<<
+
+== Enhancements
+:leveloffset: 2
+
+include::guide-tools[]
+
+<<<<
+
+include::guide-integration[]
+
+<<<<
+
+include::guide-sonar-qube-setup[]
+
+:leveloffset: 0

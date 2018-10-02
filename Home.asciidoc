@@ -1,1 +1,12 @@
-Welcome to the devon-ide wiki!
+= Devon IDE
+
+Welcome to the `devon-ide`! 
+
+This is a tool to automatically setup and update the IDE (integrated development environment) of software development projects. It is part of http://devonfw.com[devonfw].
+
+*Attention*: If you came here to setup your IDE for devon please refer to https://github.com/devonfw/devon4j/wiki/devon-ide-setup[Devon IDE Setup].
+
+To get started with this `devon-ide` check our link:features[] and see our link:guide-usage[usage guide].
+
+*Disclaimer*:
+Due to legal issues (license restrictions and incompatibilities), we are not allowed to provide a release of the complete link:guide-software-package[software-package] for download on the web. Without any further access you need to build it your self following our instructions. However, we provide the link:guide-script-package[tools] and link:guide-settings[settings] for automatic configuration of the tools (esp. Eclipse IDE) as open-source and free download.
