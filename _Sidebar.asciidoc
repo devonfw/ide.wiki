@@ -6,5 +6,4 @@
 * link:guide-integration[integration]
 * link:guide-tools[advanced tooling]
 * link:guide-eclipse-plugins[eclipse plugins]
-* link:guide-sonar-qube-setup[SonarQube Setup Guide]
-* link:guide-sonar-qube[SonarQube Usage Guide]
+* link:guide-sonar-qube[SonarQube and devonfw]
