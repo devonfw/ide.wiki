@@ -4,7 +4,7 @@ Welcome to the `devon-ide`!
 
 This is a tool to automatically setup and update the IDE (integrated development environment) of software development projects. It is part of http://devonfw.com[devonfw].
 
-*Attention*: If you came here to setup your IDE for devon please refer to https://github.com/devonfw/devon4j/wiki/devon-ide-setup[Devon IDE Setup].
+*Attention*: If you came here to setup your IDE for devon please refer to https://github.com/devonfw/devon4j/wiki/devonfw-ide-setup[Devon IDE Setup].
 
 To get started with this `devon-ide` check our link:features[] and see our link:guide-usage[usage guide].
 
