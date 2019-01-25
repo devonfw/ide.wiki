@@ -1,4 +1,4 @@
-=Redesign
+= Redesign
 
 == Motivation and Problem
 Currently when I download the devon distribution, I get tons of scripts:
@@ -15,6 +15,8 @@ Currently when I download the devon distribution, I get tons of scripts:
 * initialize.sh
 * uninstallUI.sh
 * vscode-workspaces_vs[.bat]
+* devcon[.bat]
+* devon[.bat]
 
 IMHO this is quite messy. A user new to devon will ask himself:
 
@@ -46,4 +48,77 @@ So what if there is just one script called `devon`:
 *** create settings-security.xml if not exists with random master password
 *** invoke specific setup scripts that can be added as "plugins" in a specific folder, e.g. to install npm modules, clone git repositories into the workspace
 *** ...
+* if the IDE is already initialized, it will be updated (`update-all-workspaces`)
 
+For special features such as `create-or-update-workspace «my-workspace»` I could also do `devon update «my-workspace»`.
+
+=== Initialize/update up workspace(s)
+I have already reworked the ide-configurator to be independent of Eclipse. Hence, we can use the same tool also for VS Code, IntelliJ, Android-Studio, or whatever your favorite IDE may be. The only aspects we need to know are:
+* What is/are the IDE(s) you want to use in your project?
+* Where are the according settings (workspace templates) located?
+* Where do we need to write the resulting configuration to?
+
+Actually the answer to the first question implicitly also answers the other questions. How could we answer the first question?
+
+* Auto-detection from software folder: If Eclipse is present, we will setup Eclipse, if (also) VS Code is present, we will also setup VS Code. A challenge to this approach is that sometimes IDEs are installed globally and do not come with the software folder.
+* Auto-detection from settings folder: If there are templates for IDE Eclipse, VS Code, IntelliJ, etc. then let us setup according workspaces.
+* Explicitly let the project (architect) configure this in a config-file (`variables[.bat]`?) shipped with the IDE archive.
+
+WDYT? Put your thoughts here...
+
+=== Now how to launch my IDE?
+
+Should we continue to create launch scripts like `eclipse-«workspace»[.bat]`?
+
+IMHO most people do not actually use multiple workspaces.
+Maybe the easiest solution could be that the new `devon` script without any arguments is simply also launching the IDE. But we do not want to "accidentally" update the workspaces when the IDE is launched. I see the following options:
+
+* Do not worry. As long as people do not pull the settings from git nothing will change that is unintendet.
+* Do not update workspaces if called without arguments. Only if nothing is yet initialized, the script will to a setup. To update, you would explicitly call `devon update`. If no workspace is specified, all workspaces are updated.
+
+WDYT? Put your thoughts here...
+
+=== How about IDEenv and env.sh?
+
+Many people might not even know what `IDEenv` and `env.sh` actually are. These are scripts that will find your `devon-ide` toplevel directory and initialize the environment variables (so you can run `mvn`, `npm`, etc. properly for your project). On linux and mac this has just recently turned into a tool that magically installs itself on the first usage and adds an "alias" to your shell(s) so you can always and anywhere just type `IDEenv`.
+
+Questions:
+
+* Should this also be named `devon`?
+* Would this cause confusion due to namespace clashing? So `./devon` would do something else than `devon`.
+
+The vision that I have is that you can type `devon [«options»]` anywhere in your shell no matter in which directory you are:
+
+```
+[/]# devon
+Not a devon-ide directory
+[/]$ cd /projects/devonfw/workspaces/main/devon-ide
+[devon-ide]# devon
+The devon-ide environment has been initialized
+[devon-ide]# mvn -v
+Apache Maven 3.6.0 (97c98ec64a1fdfee7767ce5ffb20918da4f719f3; 2018-10-24T20:41:47+02:00)
+Maven home: /projects/devonfw/software/maven
+Java version: 1.8.0_191, vendor: Oracle Corporation, runtime: /projects/devonfw/software/java/Contents/Home/jre
+Default locale: en_DE, platform encoding: UTF-8
+OS name: "mac os x", version: "10.14.2", arch: "x86_64", family: "mac"
+[devon-ide]# devon eclipse
+Launching Eclipse in workspace main
+[devon-ide]# devon eclipse test
+Launching Eclipse in workspace test
+[devon-ide]# devon vscode
+Launching VS Code in workspace main
+[devon-ide]# devon update test
+Updating workspace test
+[devon-ide]# devon create stable
+Creating workspace stable
+[devon-ide]# devon gui
+Launching devcon GUI
+```
+
+As you can see there is lots to discuss:
+
+* Should we integrate `devcon` with `devon-ide`?
+* How should we name the CLI argument commands to `devon`?
+** In the example above `devon create stable` means to create a workspace `stable`. In devcon context we would use this to create a project called `stable` from the archetype, right? Therefore we need to discuss and design this greate new future...
+
+WDYT? Put your thoughts here...
