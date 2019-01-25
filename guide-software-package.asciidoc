@@ -61,6 +61,7 @@ Eclipse is typically the most complicated animal out of the tools. Here is a sug
 .. Click `Install/Update`.
 .. Quit the installer
 . Install http://downloads.sonarsource.com/eclipse/eclipse/[sonar-ide] (for SonarQube support - temporary omitted due to issue #13)
+. Optionally install https://www.genuitec.com/updates/devstyle/ci/[DevStyle] for a eye-friendly dark mode that really works (Eclipse default dark theme is completely broken and unusable)
 . Install additional plugins as needed
 . Remove any internal (non-public) update sites after installation
 . Test your Eclipse distribution.
