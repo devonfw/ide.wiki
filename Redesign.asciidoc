@@ -62,7 +62,7 @@ I have already reworked the ide-configurator to be independent of Eclipse. Hence
 Actually the answer to the first question implicitly also answers the other questions. How could we answer the first question?
 
 * Auto-detection from software folder: If Eclipse is present, we will setup Eclipse, if (also) VS Code is present, we will also setup VS Code. A challenge to this approach is that sometimes IDEs are installed globally and do not come with the software folder.
-* Auto-detection from settings folder: If there are templates for IDE Eclipse, VS Code, IntelliJ, etc. then let us setup according workspaces.
+* Auto-detection from settings folder: If there are templates for Eclipse, VS Code, IntelliJ, etc. then let us setup according workspaces.
 * Explicitly let the project (architect) configure this in a config-file (`variables[.bat]`?) shipped with the IDE archive.
 
 WDYT? Put your thoughts here...
