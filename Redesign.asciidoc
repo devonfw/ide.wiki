@@ -1,7 +1,7 @@
 = Redesign
 
 == Motivation and Problem
-Currently when I download the devon distribution, I get tons of scripts:
+Currently when I download the devon distribution, I get tons of scripts in the top-level directory of the IDE installation:
 
 * console[.bat]
 * create-or-update-workspace[.bat]
