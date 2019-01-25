@@ -31,7 +31,7 @@ These are just a few of tons of such questions. Further there are many awesome f
 
 == Conclusion
 
-In order to make the life easier for our users we want to redesign the devon-ide. When things are simpler also less quetions will appear what also makes our life eaiser (less support effort, more happy users, etc.).
+In order to improve the UX we want to redesign the devon-ide. When things are simpler also less quetions will appear what also makes our life eaiser (less support effort, more happy users, etc.).
 
 == Proposal
 
