@@ -35,7 +35,8 @@ In order to make the life easier for our users we want to redesign the devon-ide
 
 I would like to propose that we reduce the number of scripts (in the main directory and used by end-users) to an ultimate minimum. With that I mean one or two.
 
-So what if there is just one script called `devon`
+So what if there is just one script called `devon`:
+
 * if the IDE is not initialized yet, it will do so
 ** perform all the current things
 *** copy settings.xml
