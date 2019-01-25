@@ -25,7 +25,7 @@ IMHO this is quite messy. A user new to devon will ask himself:
 * If there is `uninstallUI` where is `installUI`? Answer is IMHO: `initialize` installs the "UI" (Angular npm tools)
 * What is `s2` and what do these `s2` scripts do? Answer is: I do not have a clue either. Maybe Amazon S2?
 * If I run `variables` Script or `env.sh` nothing really seems to happen (and my environment is not properly set on linux/mac). What is that for? Answer is: These are no scripts to be executed. They are to be sourced by other scripts.
-* Why is there `workspaces` and ` workspaces_vs`? Do I need both?
+* Why is there `workspaces` and `workspaces_vs`? Do I need both?
 
 These are just a few of tons of such questions. Further there are many awesome features like `IDEenv` that people do not even are aware of.
 
