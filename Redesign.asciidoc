@@ -53,7 +53,8 @@ So what if there is just one script called `devon`:
 For special features such as `create-or-update-workspace «my-workspace»` I could also do `devon update «my-workspace»`.
 
 === Initialize/update up workspace(s)
-I have already reworked the ide-configurator to be independent of Eclipse. Hence, we can use the same tool also for VS Code, IntelliJ, Android-Studio, or whatever your favorite IDE may be. The only aspects we need to know are:
+I have already reworked the ide-configurator to be independent of Eclipse. Hence, we can use the same tool also for VS Code, IntelliJ, Android-Studio, or whatever your favorite IDE may be (We do not want to support a zoo of IDEs but could allow the community to provide support for "unofficial" IDEs. However, I see "VS Code" as something we should officially support besides Eclipse as it is evolving great and gives us free Angular support while Angular development with Eclipse is still a pain). The only aspects we need to know are:
+
 * What is/are the IDE(s) you want to use in your project?
 * Where are the according settings (workspace templates) located?
 * Where do we need to write the resulting configuration to?
