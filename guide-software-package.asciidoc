@@ -32,7 +32,7 @@ Eclipse is typically the most complicated animal out of the tools. Here is a sug
 
 . Download the latest stable version of `Eclipse IDE for JEE developers` from https://www.eclipse.org/downloads/
 . Unzip it to your `software` folder and launch it
-. Install CobiGen
+. Install https://github.com/devonfw/tools-cobigen/releases[CobiGen] (incremental code-generator)
 . Install http://andrei.gmxhome.de/eclipse/[any edit tools] (for easy compare with clipboard, etc.)
 . Install http://eclipse-cs.sf.net/update/[eclipse-cs] (for checkstyle support)
 . Install http://findbugs.cs.umd.edu/eclipse/[findbugs] (for findbugs support)
