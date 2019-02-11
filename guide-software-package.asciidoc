@@ -41,16 +41,15 @@ Eclipse is typically the most complicated animal out of the tools. Here is a sug
 . Install http://subclipse.tigris.org/update_1.10.x[subclipse] (in case SVN support is needed. Exclude Subclipse Integration for Mylyn, Subversion Revision Graph and JNA Library)
 . Install http://dist.springsource.com/release/TOOLS/update/e4.7/[STS] (in case Spring Tools are needed. Install Spring IDE [AOP | Batch | Security] Extension, Spring IDE Maven Support, Eclipse Quicksearch and Spring IDE Core)
 . Install http://basti1302.github.com/startexplorer/update/[StartExplorer] (for support to open current item in file manager of your OS)
-. Install http://marketplace.eclipse.org/content/tm-terminal[TM Terminal]
+. Install http://marketplace.eclipse.org/content/tm-terminal[TM Terminal] (open terminal/shell inside Eclipse as view)
 . Install https://marketplace.eclipse.org/content/enhanced-class-decompiler[Enhanced Class Decompiler]
-. Install http://download.eclipse.org/egit/github/updates/[github mylyn integration]
-. Install http://download.eclipse.org/datatools/1.14.1.201712071719/repository/[Data Tools Platform]
-. Install http://www.soapui.org/eclipse/update/site.xml[SoapUI for service testing]
-. Install http://regex-util.sourceforge.net/update/[regex util]
-. Install https://m-m-m.github.io/eclipse-templatevariables/latest[TemplateVariables for advanced JDT templates]
+. Install http://download.eclipse.org/egit/github/updates/[github mylyn integration] (for devonfw projects that want to access github issues in Eclipse)
+. Install http://download.eclipse.org/datatools/1.14.1.201712071719/repository/[Data Tools Platform] (for DB viewer/access inside Eclipse)
+. Install http://www.soapui.org/eclipse/update/site.xml[SoapUI] (for service testing)
+. Install http://regex-util.sourceforge.net/update/[regex util] (to test regular expressions)
+. Install https://m-m-m.github.io/eclipse-templatevariables/latest[TemplateVariables] (for advanced JDT templates)
 . If not already available install http://download.eclipse.org/technology/m2e/releases/[m2e] (for maven support)
 . Install https://download.eclipse.org/m2e-wtp/releases/1.4/[m2e-wtp] (for maven integration into WTP, only required for non-spring-boot legacy JEE projects)
-. Install http://ifedorenko.github.com/m2e-extras/[m2e dynamic source code lookup] (as workaround if you can not see source-code while debugging maven projects)
 . Ensure you have https://github.com/devonfw/devon-ide/tree/master/eclipse-m2e[eclipse-m2e] checked out and import this into your eclipse as existing Maven project. This will trigger the download and installation of some m2e extensions.
 . If not already available install http://download.eclipse.org/egit/updates[egit] (for git support)
 . In mylyn (`Task List` view) click `Add Repository` and then `Install More Connectors...`
