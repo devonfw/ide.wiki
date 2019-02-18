@@ -52,7 +52,7 @@ So what if there is just one script called `devon`:
 
 For special features such as `create-or-update-workspace «my-workspace»` I could also do `devon update «my-workspace»`.
 
-=== Initialize/update up workspace(s)
+=== Initialize/update workspace(s)
 I have already reworked the ide-configurator to be independent of Eclipse. Hence, we can use the same tool also for VS Code, IntelliJ, Android-Studio, or whatever your favorite IDE may be (We do not want to support a zoo of IDEs but could allow the community to provide support for "unofficial" IDEs. However, I see "VS Code" as something we should officially support besides Eclipse as it is evolving great and gives us free Angular support while Angular development with Eclipse is still a pain). The only aspects we need to know are:
 
 * What is/are the IDE(s) you want to use in your project?
@@ -66,6 +66,8 @@ Actually the answer to the first question implicitly also answers the other ques
 * Explicitly let the project (architect) configure this in a config-file (`variables[.bat]`?) shipped with the IDE archive.
 
 WDYT? Put your thoughts here...
+
+JH: My current thought is that we can provide some magic for the simple default script but we should simply allow to call `devon eclipse` to start eclipse and `devon vscode` to run vscode in your current project and workspace. If the workspace is not initialized it will be done for you automatically.
 
 === Now how to launch my IDE?
 
