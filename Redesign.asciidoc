@@ -81,6 +81,8 @@ Maybe the easiest solution could be that the new `devon` script without any argu
 
 WDYT? Put your thoughts here...
 
+JH: I already created a prototyp where `devon eclipse` can start eclipse, etc. You can also run advanced things such as `devon eclipse ws-update run` or `devon eclipse ws-reverse` (as replacement for `update-eclipse-workspace-settings`). My proposal for the non-geek user-script in the home directory (e.g. called `ide[.bat]` or `start[.bat]`) we should do all initializations, also update the workspace and then launch the IDE (if not already running, e.g. for eclipse we can figure out via lock file).
+
 === How about IDEenv and env.sh?
 
 Many people might not even know what `IDEenv` and `env.sh` actually are. These are scripts that will find your `devon-ide` toplevel directory and initialize the environment variables (so you can run `mvn`, `npm`, etc. properly for your project). On linux and mac this has just recently turned into a tool that magically installs itself on the first usage and adds an "alias" to your shell(s) so you can always and anywhere just type `IDEenv`.
