@@ -1,3 +1,4 @@
+* link:Home[]
 * link:features[]
 * link:usage[]
 * link:script-package[]
