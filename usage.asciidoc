@@ -3,7 +3,7 @@ toc::[]
 
 = Usage
 
-This section explains you how to use the `oasp4j-ide`. First we explain the usage from a developer perspective. For advanced usage there is also a section for the architect (technical lead).
+This section explains you how to use the `devon-ide`. First we explain the usage from a developer perspective. For advanced usage there is also a section for the architect (technical lead).
 
 == Developer Usage
 As a developer you are supported to setup your IDE within minutes. Only a minimum number of manual steps is required.
@@ -12,18 +12,18 @@ As a developer you are supported to setup your IDE within minutes. Only a minimu
 You need a client for your version-control-system (e.g. http://git-scm.com/[git]) properly installed on your machine. On Windows we recommend to use Tortoise for integration into _Windows Explorer_.
 
 === Download
-For the `oasp4j-ide` you need the following parts:
+For the `devon-ide` you need the following parts:
 
-* http://repo1.maven.org/maven2/io/oasp/java/ide/oasp4j-ide-scripts/[oasp4j-ide-scripts] +
-the link:guide-script-package[script-package] named `oasp4j-ide-scripts-<version>.zip`
-* a link:guide-software-package[software-package] named `oasp4j-ide-software-<version>.zip`
-* http://repo1.maven.org/maven2/io/oasp/java/ide/oasp4j-ide-settings/[oasp4j-ide-settings] +
+* http://repo1.maven.org/maven2/com/devonfw/tools/ide/devon-ide-scripts/[devon-ide-scripts] +
+the link:guide-script-package[script-package] named `devon-ide-scripts-«version».zip`
+* a link:guide-software-package[software-package] named `devon-ide-software-«version».zip`
+* http://repo1.maven.org/maven2/com/devonfw/tools/ide/devon-ide-settings/[devon-ide-settings] +
 the link:guide-settings[settings] that are checked into your version-control repository by the xref:architect-usage[architect].
 
 WARNING: First download any ZIP file to local disc before extracting. Avoid using windows explorer internal ZIP support that might cause trouble with long filenames. Instead use `Extract here` feature (e.g. from http://www.7-zip.org/[7-zip]).
 
 === Install
-To "install" the `oasp4j-ide` follow these simple steps:
+To "install" the `devon-ide` follow these simple steps:
 
 . Create the _project directory_ as a new directory of your choice for your project. Avoid long paths and white spaces to prevent trouble.
 . Extract the link:guide-script-package[script-package] into the _project directory_.
