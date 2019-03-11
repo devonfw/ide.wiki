@@ -69,10 +69,3 @@ This is so cool! How do I get started?
 Simply link:download[] the latest version of `devon-ide`, extract it to a new folder (`${DEVON_IDE_HOME}`) like e.g. `/projects/my-example-project` (or `C:\projects\my-example-project`) and run `setup` script (`setup.bat` on windows) in the toplevel folder.
 
 For further details see link:usage[].
-
-== Prerequesties
-
-We try to make it as simple as possible for you. However, there are some minimal prerequesites:
-
-* You need to have a tool to extract `*.tgz` files (`tar` and `gzip`). On Windows use https://www.7-zip.org/[7zip]. On all other platforms this comes out of the box.
-* You need to have `git` installed. On Windows download and install from  https://git-scm.com/download/win[here]. This also ships with `bash` and `curl` on Windows what also is required.
