@@ -54,35 +54,13 @@ The `devon` command supports a plugable set of _commandlets_. Such commandlet is
 
 Technically a commandlet is a bash script located in `$DEVON_IDE_HOME/scripts/command`. So if you want to integrate another tool with `devon-ide` we are awaiting your pull-request.
 
-=== build
-The `build` commandlet is an abstraction of build systems like `mvn` (maven), `gradle`, `npm`, etc.
-It will auto-detect your build-system (via existence of files like `pom.xml`, `package.json`, etc.). According to this detection it will simply delegate to the according commandlet of the specific build system. If that build-system is not yet available it will be downloaded and installed automatically.
+The following commandlets are currently available:
 
-So `devon build` allows users to build any project without bothering about the build-system. Further specific build options can be configured per projects what allows `devon build` to be a universal part of every _definition of done_. Before pushing your changes simply always run the following command to verify the build:
-
-`devon build`
-
-=== eclipse
-The `eclipse` commandlet allows to install, configure, and launch the https://eclipse.org/[Eclipse IDE].
-To launch Eclipse for your current workspace and devon-ide installation simply run:
-`devon eclipse`
-
-== gradle
-
-== ide
-
-== java
-
-== mvn
-
-== ng
-
-== release
-Create a release in a standardized way including the following steps:
-
-* verify the current project, determine and print out release information.
-* ask user for confirmation
-* bump release to «version» in build configuration (e.g. `pom.xml` files)
-* create annotated tag for release as `release/«version»`
-
-== vscode
+* link:build[]
+* link:eclipse[]
+* link:gradle[]
+* link:ide[]
+* link:java[]
+* link:mvn[]
+* link:ng[]
+* link:release[]
