@@ -1,0 +1,81 @@
+:toc:
+toc::[]
+
+= Structure
+The directory layout of your `devon-ide` will look like this:
+
+.File structure of your devon-ide
+[source]
+----
+/projects (or C:\Projects, etc.)
+└──/my-project ($DEVON_IDE_HOME)
+    ├──/conf
+    ├──/log
+    ├──/scripts
+    ├──/settings
+    ├──/software
+    ├──/system
+    ├──/updates
+    ├──/workspaces
+    ├──setup
+    ├──setup.bat
+    └──TERMS_OF_USE.adoc
+----
+
+== conf
+This folder contains configurations for your IDE:
+
+.File structure of the conf folder
+[source]
+----
+/conf
+├──/.m2
+│  ├──/repository
+│  │  ├──/ant
+│  │  ├──/...
+│  │  └──/zw
+│  ├──settings-security.xml
+│  └──settings.xml
+├──/.sonar
+├──/...
+└──variables
+----
+
+The `.m2` folder is used for configurations of link:mvn[maven]. It contains the local `repository` folder used as cache for artifacts downloaded and installed by maven (see also https://maven.apache.org/guides/introduction/introduction-to-repositories.html[maven repositories]).
+Further there are two configuration files for maven:
+
+* https://maven.apache.org/settings.html[settings.xml] initialized from a template from your `devon-ide` xref:settings[]. You may customize this to your needs (configuring HTTP proxies, credentails, or other user-specific settings).
+* https://maven.apache.org/guides/mini/guide-encryption.html[settings-security.xml] is auto-generated for you by `devon-ide` with a random password. This should make it easier for `devon-ide` users to use https://maven.apache.org/guides/mini/guide-encryption.html[password encryption] and never add passwords in plain text for better security.
+
+Finally there is a file `variables` for the user-specific link:configuration[] of `devon-ide`.
+
+== log
+The log directory is used to store log files e.g. for the IDE link:configurator[]. You may look here for debug information if something goes wrong.
+
+== scripts
+This directory is the heart of the `devon-ide` and contains the required link:https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts[scripts].
+
+.File structure of the conf folder
+[source]
+----
+/scripts
+├──/command
+│  ├──build
+│  ├──...
+│  └──vscode
+├──devon
+├──devon.bat
+├──environment-project
+├──environment-project.bat
+├──functions
+├──variables
+└──variables.bat
+----
+
+The https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts/command[command] folder contains the link:cli#commandlets[commandlets].
+The https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts/devon[devon] script is the key link:cli[command line interface] for `devon-ide`. For windows there is also https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts/devon.bat[devon.bat] to be used in CMD or PowerShell.
+As the `devon` link:cli[CLI] can be used as global command on your computer from any directory and gets link:install[installed] centrally it aims to be stable, minimal, and leightweight. The key logic to setup the environment variables is therefore in a separate script https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts/environment-project[environment-project] and its Windows variant https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts/environment-project.bat[environment-project.bat] inside this `scripts` folder.
+The file https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts/functions[functions] contains a collection of reusable bash functions. These are sourced and used by the link:cli#commandlets[commandlets].
+Finally the https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts/variables[variables] and its Windows equivalent https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts/variables.bat[variables.bat] contain defaults for the general link:configuration[] of `devon-ide`.
+
+==
