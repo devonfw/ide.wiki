@@ -1,0 +1,22 @@
+:toc:
+toc::[]
+
+= Variables
+
+The `devon-ide` defines a set of standard variables to your environment that are described by the following table.
+Those variables printed *bold* are also exported in your shell (except for windows CMD that does not have such concept). Please note that we are trying to minimize any potential side-effect from `devon-ide` to the outside world by reducing the number of variables and only exporting those that are required.
+
+.Varialbes of devon-ide
+[options="header"]
+|=======================
+|*Variable*|*Value*|*Meaning*
+|`DEVON_IDE_HOME`|e.g. `C:\projects\my-project`|The toplevel directory of your `devon-ide` link:structure[].
+|*`JAVA_HOME`*|`$DEVON_IDE_HOME/software/java`|Path to JDK
+|`SETTINGS_PATH`|`$DEVON_IDE_HOME/settings`|Path to your link:settings[]. To keep `oasp4j-ide` legacy behaviour set this to `$DEVON_IDE_HOME/workspaces/main/development/settings`.
+|*`M2_REPO`*|`$DEVON_IDE_HOME/conf/.m2/repository`|Path to your local maven repository. For projects without high security demands, you may change this to the maven default `~/.m2/repository` and share your repository amongst multiple projects.
+|*`MAVEN_HOME`*|`$DEVON_IDE_HOME/software/maven`|Path to Maven
+|*`MAVEN_OPTS`*|`-Xmx512m -Duser.home=$DEVON_IDE_HOME/conf`|Maven options
+|`ECLIPSE_VMARGS`|`-Xms128M -Xmx768M -XX:MaxPermSize=256M`|JVM options for Eclipse
+|=======================
+
+
