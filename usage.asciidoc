@@ -5,28 +5,6 @@ toc::[]
 
 This section explains you how to use the `devon-ide`. We assume you have successfully link:install[instealled] it first.
 
-== Structure
-The directory layout of your `devon-ide` will look like this:
-
-.File structure of your devon-ide
-[source]
-----
-/projects (or C:\Projects, etc.)
-└── /my-project ($DEVON_IDE_HOME)
-    ├── /conf
-    ├── /log
-    ├── /scripts
-    ├── /settings
-    ├── /software
-    ├── /system
-    ├── /updates
-    ├── /workspaces
-    ├── setup
-    ├── setup.bat
-    └── TERMS_OF_USE.adoc
-----
-
-
 == Developer Usage
 As a developer you are supported to setup your IDE within minutes. Only a minimum number of manual steps is required.
 
