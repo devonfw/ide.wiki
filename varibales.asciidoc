@@ -17,6 +17,7 @@ Those variables printed *bold* are also exported in your shell (except for windo
 |*`MAVEN_HOME`*|`$DEVON_IDE_HOME/software/maven`|Path to Maven
 |*`MAVEN_OPTS`*|`-Xmx512m -Duser.home=$DEVON_IDE_HOME/conf`|Maven options
 |`ECLIPSE_VMARGS`|`-Xms128M -Xmx768M -XX:MaxPermSize=256M`|JVM options for Eclipse
+|`ECLIPSE_PLUGINS`|`...too long...`|Array with "update site URLs" and "feature groups" to cusomize required link:eclipse#plugins[eclipse plugins].
 |=======================
 
 
