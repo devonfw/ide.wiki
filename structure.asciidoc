@@ -78,4 +78,35 @@ As the `devon` link:cli[CLI] can be used as global command on your computer from
 The file https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts/functions[functions] contains a collection of reusable bash functions. These are sourced and used by the link:cli#commandlets[commandlets].
 Finally the https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts/variables[variables] and its Windows equivalent https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts/variables.bat[variables.bat] contain defaults for the general link:configuration[] of `devon-ide`.
 
-==
+== settings
+The https://github.com/devonfw/devon-ide/tree/master/settings/src/main/settings[settings] folder contains the project specific link:settings[] for link:configuration[] of `devon-ide`. A collaborative project should use `git` to manage these settings and synchronize changes within the team.
+
+.File structure of settings
+[source]
+----
+/settings
+├──/devon
+├──/eclipse
+├──/maven
+├──/...
+├──/sonarqube
+├──/vscode
+├──variables
+└──variables.bat
+----
+
+There are folders with configurations, templates, documentation, etc. for the tools used in your project. So the `maven` folder contains the templates for the `settings.xml` file that is copied to the `conf/.m2` folder on setup (if no such file already exists). You may also put individual things such as scripts for https://addons.mozilla.org/de/firefox/addon/greasemonkey[greasemonkey] or https://chrome.google.com/webstore/detail/tampermonkey[tampermonkey], or for your database or whatever may be useful and worth to share in your team.
+Further, for the IDEs such as `eclipse` or `vscode` the according folders contain the templates to manage the workspace via link:configurator[configurator].
+Finally, the `variables[.bat]` scripts contain the project-level link:configuration[] of `devon-ide`.
+
+== software
+The `software` folder contains the third party tools for your IDE such as link:mvn[maven], link:npm[], link:java[], etc. With respect to the licenses and our https://github.com/devonfw/devon-ide/blob/master/scripts/src/main/resources/TERMS_OF_USE.adoc[TERMS_OF_USE] you may create a custom archive containing a `devon-ide` together with the required software. However, to be platform indepentent and allow lightweight updates the `devon-ide` is capable to download and link:install[] the software automatically for you.
+
+== system
+The link:https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/system[system] folder contains documentation and solutions for operation system specific link:integration[]. Please have a look to get the maximum out of `devon-ide` and become a very efficient power user.
+
+== updates
+The `updates` folder is used for temporary data. This includes extracted archives for installation and updates as well as backups on updates to prevent data loss. If all works fine you may clean this folder to save some kilo- or mega-bytes. Otherwise you can ignore it unless you are looking for a backup after a failed or unplanned upgrade.
+
+== workspaces
+The `workspaces` folder contains... TODO
