@@ -11,7 +11,7 @@ Please note that we are trying to minimize any potential side-effect from `devon
 [options="header"]
 |=======================
 |*Variable*|*Value*|*Meaning*
-|`DEVON_IDE_HOME`|e.g. `/projects/my-project`|The toplevel directory of your `devon-ide` link:usage#structure[structure].
+|`DEVON_IDE_HOME`|e.g. `/projects/my-project`|The toplevel directory of your `devon-ide` link:structure[structure].
 |`PATH`|`$PATH:$DEVON_IDE_HOME/software/java:...`|You system path is adjusted by `devon` link:cli[command].
 |*`DEVON_OLD_PATH`*|`...`|A "backup" of `PATH` before it was extended by `devon` to allow restting it. Internal variable that should never be set or tweaked.
 |`WORKSPACE`|`main`|The link:workspace[] you are currently in. Defaults to `main` if you are not inside a link:workspace[].
