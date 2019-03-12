@@ -1,7 +1,7 @@
 :toc:
 toc::[]
 
-= Installation
+= Setup
 
 == Prerequisites
 We try to make it as simple as possible for you. However, there are some minimal prerequesites:
@@ -12,7 +12,7 @@ We try to make it as simple as possible for you. However, there are some minimal
 == Download
 Releases of `devon-ide` are published to maven central. You can download them from https://repo.maven.apache.org/maven2/com/devonfw/tools/ide/devon-ide-scripts/[here]. 
 
-== Setup
+== Install
 Create a central folder like `C:\projects` or `/projects`. Inside this folder create a sub-folder for your new project such as `my-project` and extract the contents of the downloaded archive (`devon-ide-scripts-*.tar.gz`) into this new folder. Run the command `setup` in this folder (on windows just double click `setup.bat`).
 That's all. To get started read the link:usage[].
 
