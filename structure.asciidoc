@@ -133,3 +133,9 @@ Within the workspace folder (e.g. `workspaces/main`) you are again free to creat
 
 In the `main` workspace you may find the cloned forks for regular work of `devon4j` as a base to create pull-requests while in the `stable` workspace there is a clone of `devon4j` from the official https://github.com/devonfw/devon4j/[devon4j].
 However this is just an example. Some people like to create separate worksapces for development and maintenance branches with git others just switch between those via `git checkout`.
+
+== setup
+For simplicity and better UX there are scripts `setup` as well as its Windows equivalent `setup.bat` for the initial link:install#setup[setup] of `devon-ide`. You could of cause do the setup manually with the link:cli[CLI] but to get started we wanted to make it as easy as possible for newcomers.
+
+== TERMS_OF_USE
+You need to agree with the https://github.com/devonfw/devon-ide/blob/master/TERMS_OF_USE.adoc[TERMS_OF_USE] in order to use `devon-ide`. Everything included out of the box applies to open-source licenses. However, due to the many thrid party components with their licenses and terms we want to make this clear to all our users and be compliant.
