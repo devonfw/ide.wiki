@@ -109,4 +109,27 @@ The link:https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resou
 The `updates` folder is used for temporary data. This includes extracted archives for installation and updates as well as backups on updates to prevent data loss. If all works fine you may clean this folder to save some kilo- or mega-bytes. Otherwise you can ignore it unless you are looking for a backup after a failed or unplanned upgrade.
 
 == workspaces
-The `workspaces` folder contains... TODO
+The `workspaces` folder contains folders for your active work. There is a workspace folder `main` dedicated for your primary work. You may do all your work inside the `main` workspace. Also you are free to create any number of additional workspace folders named as you like (e.g. `test`, `release`, `testing`, `my-sub-project`, etc.). Unsing multiple workspaces is especially relevant for Eclipse as each workspace has its own Eclipse instance and configuration.
+
+Within the workspace folder (e.g. `workspaces/main`) you are again free to create sub-folders for (sub-)projects according to your needs. We assume that in most cases you clone git repositories here. The following structure shows an example layout for devonfw:
+
+.File structure of workspaces
+[source]
+----
+/workspaces
+├──/main
+│  ├──/.metadata (Eclipse workspace config)
+│  ├──/CobiGen_Templates
+│  ├──/devon-ide
+│  ├──/devon4j
+│  ├──/my-thai-star
+│  └──/sonar-devon-plugin
+└──/stable
+   ├──/.metadata (Eclipse workspace config)
+   ├──/devon-ide
+   ├──/devon4j
+   └──/sonar-devon-plugin
+----
+
+In the `main` workspace you may find the cloned forks for regular work of `devon4j` as a base to create pull-requests while in the `stable` workspace there is a clone of `devon4j` from the official https://github.com/devonfw/devon4j/[devon4j].
+However this is just an example. Some people like to create separate worksapces for development and maintenance branches with git others just switch between those via `git checkout`.
