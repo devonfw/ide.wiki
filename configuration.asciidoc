@@ -1,0 +1,18 @@
+:toc:
+toc::[]
+
+= Configuration
+
+The `devon-ide` aims to be highly configurable and flexible. The configuration of the link:cli[devon] command and environment variables takes place via `variables` (and for Windows according `variables.bat`) files. The following list shows these configuration files in the order they are loaded so files can override those files above in the list:
+
+0. build in defaults (`JAVA_VERSION`, `ECLIPSE_PLUGINS`, etc.)
+1. `scripts/variables[.bat]` - defaults provided by `devon-ide`. Never directly modify this file!
+2. `variables[.bat]` - optional variables e.g. if you need to tweak `SETTINGS_PATH`.
+3. `settings/variables[.bat]` (`$SETTINGS_PATH/variables[.bat]`) - project specific configurations from link:settings[].
+4. `conf/variables[.bat]` - user specific configurations (e.g. `M2_REPO=~/.m2/repository`). During setup this file is created by copying a template from `$SETTINGS_PATH/devon/variables[.bat]`.
+
+In order to know what to configure have a look at the available link:variables[].
+
+Please only tweak configurations that you need to change and take according responsibility. Flexibiltiy comes with some price. Of course you can break everything if you do the wrong things.
+
+Further, you can configure link:mvn[maven] via `conf/settings.xml`. To configure your IDE such as link:eclipse[] or link:vscode[] you can tweak the link:settings[].
