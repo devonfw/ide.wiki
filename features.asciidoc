@@ -5,10 +5,10 @@ toc::[]
 
 Every developer needs great tools to work efficient. Setting all this up manually can be tedious and error-prone. Further, different projects may require different versions and configurations of such tools. Especially configurations like code-formatters should be consistent within a project to avoid diff-wars.
 
-The `devon-ide` will solve all these problems. For details take a look at the link:features[].
+The `devon-ide` will solve all these problems. We focus on link:java[] projects using link:eclipse[] and link:mvn[maven] and as well as link:ng[angular] projects using link:vscode[Visual Studio Code] and link:npm[].
+However, also other tools and languages are supported (e.g. link:gradle[]) or can be easily integrated as link:cli#commandlet[commandlet]. 
 
-
-This section describes the features and goals of the `devon-ide`. In general we provide a simple but powerful solution to simplify the installation, configuration and maintenance of your IDE. We focus on https://www.java.com/[Java] projects using https://www.eclipse.org/[Eclipse] but also support other languages and IDEs. If that fits your requirements so far here are the features we can offer for you:
+Here are the features we can offer for you with `devon-ide`:
 
 * *Efficient* +
 Setup your IDE within minutes tailored for the requirements of your project.
@@ -27,6 +27,8 @@ Further you can define user-specific settings in `variables-customized` (see lin
 Have as many instances of the `devon-ide` "installed" on your machine for different projects with different tools, tool versions and configurations. No physical installation and no tweaking of your operating system. "Installations" of `devon-ide` do not interfere with each other nor with other installed software.
 * *Multiple Workspaces* +
 Support working with different workspaces on different branches. Create and update new workspaces with few clicks. See the workspace name in the title-bar of your IDE so you do not get confused and work on the right branch.
+* *Free* +
+The `devon-ide` is free just like everything from http://devonfw.com[devonfw]. See https://github.com/devonfw/devon-ide/blob/master/TERMS_OF_USE.adoc[TERMS_OF_USE] for details.
 
 == Motiviation
 
