@@ -1,6 +1,6 @@
 * link:Home[]
 * link:features[]
-* link:install[download & install]
+* link:install[download & setup]
 * link:usage[]
 * link:cli[command line interface]
 * link:varibales[]
