@@ -5,67 +5,18 @@ toc::[]
 
 Welcome to the `devon-ide`! 
 
-The `devon-ide` is a fantastic tool to automatically download, install, setup and update the IDE (integrated development environment) of software development projects. It is part of http://devonfw.com[devonfw].
+The `devon-ide` is a fantastic tool to automatically download, install, setup and update the IDE (integrated development environment) of your software development projects.
 
-== Introduction
+For further details visit the following links:
 
-Every developer needs great tools to work efficient. Setting all this up manually can be tedious and error-prone. Further, different projects may require different versions and configurations of such tools. Especially configurations like code-formatters should be consistent within a project to avoid diff-wars.
+* link:features[features & motivation]
+* link:setup[download & setup]
+* link:usage[]
 
-The `devon-ide` will solve all these problems. For details take a look at the link:features[].
+TL;DR?
 
-== Motiviation
-
-`TL;DR`? Lets talk to developers in the proper language. Here are examples with `devon-ide`:
-
-[source,bash]
---------
-[/]$ devon
-You are not inside a devon IDE installation: /
-[/]$ cd /projects/devon
-[devon]$ mvn
-zsh: command not found: mvn
-[devon]$ devon
-devon-ide has environment variables have been set for /projects/devon
-[devon]$ mvn -v
-Apache Maven 3.6.0 (97c98ec64a1fdfee7767ce5ffb20918da4f719f3; 2018-10-24T20:41:47+02:00)
-Maven home: /projects/devon/software/maven
-Java version: 1.8.0_191, vendor: Oracle Corporation, runtime: /projects/devon/software/java
-Default locale: en_DE, platform encoding: UTF-8
-OS name: "mac os x", version: "10.14.3", arch: "x86_64", family: "mac"
-[devon]$ cd /projects/ide-test
-[ide-test]$ devon
-devon-ide has environment variables have been set for /projects/ide-test
-[ide-test]$ mvn -v
-Apache Maven 3.6.0 (97c98ec64a1fdfee7767ce5ffb20918da4f719f3; 2018-10-24T20:41:47+02:00)
-Maven home: /projects/ide-test/software/maven
-Java version: 11.0.2, vendor: Oracle Corporation, runtime: /projects/ide-test/software/jdk/Contents/Home
-Default locale: en_DE, platform encoding: UTF-8
-OS name: "mac os x", version: "10.14.3", arch: "x86_64", family: "mac"
-[ide-test]$ devon eclipse
-Your workspace main has been created
-launching Eclipse...
-[ide-test]$ cd workspaces/main/myproject
-[myproject]$ devon build
-[INFO] Scanning for projects...
-...
-[INFO] BUILD SUCCESS
---------
-
-This was just a very simple demo of what `devon-ide` can do. For further details have a look at our link:cli[CLI documentation].
-
-Now you might ask:
-
-* But I use Windows/Linux/MacOS/...? - works on all platforms!
-* But how about Windows CMD or Power-Shell? - works!
-* But what if I use cygwin or git-base on windows? - works!
-* But I love to use ConEmu or Commander? - works with full integration!
-* How about MacOS Terminal or iTerm2? - works with full integration!
-* But I use zsh? - works!
-* ...? - works!
-
-== Getting started
-
-This is so cool! How do I get started?
-Simply link:download[] the latest version of `devon-ide`, extract it to a new folder (`${DEVON_IDE_HOME}`) like e.g. `/projects/my-example-project` (or `C:\projects\my-example-project`) and run `setup` script (`setup.bat` on windows) in the toplevel folder.
-
-For further details see link:usage[].
+1. https://repo.maven.apache.org/maven2/com/devonfw/tools/ide/devon-ide-scripts/[download]
+2. extract to `C:\projects\my-project-name` or `/projects/my-project-name`
+3. run `setup` script
+4. run `eclipse-main` to launch Eclipse or `vscode-main` for Visual Studio code
+5. happy hacking!
