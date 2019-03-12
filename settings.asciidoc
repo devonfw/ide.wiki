@@ -3,31 +3,61 @@ toc::[]
 
 = Settings
 
-The `devon-ide` requires settings to configure the arbitrary tools. Unlike the other packages, these settings shall be distributed and maintained via the version-control-system (e.g. http://git-scm.com/[git]) of your project. To get an initial set of these settings we provide the https://github.com/devonfw/devon-ide/tree/master/settings[devon-ide-settings] as an initial package that you can download from http://search.maven.org/#search|ga|1|a%3A%22devon-ide-settings%22[here].
+The `devon-ide` requires `settings` with configuration templates for the arbitrary tools.
+
+To get an initial set of these settings we provide the https://github.com/devonfw/devon-ide/tree/master/settings/src/main/settings[devon-ide-settings] as an initial package. These are also released so you can download a the lastes stable version from http://search.maven.org/#search|ga|1|a%3A%22devon-ide-settings%22[maven central].
+
+To test `devon-ide` or for small projects you can also use these default settings.
+However, for collaborative projects we strongly encourage you to distribute and maintain the settings via a dedicated and project specific `git` repository (or any other version-control-system). This gives you the freedom to control and manage the tools with their versions and configurations during the project lifecycle.
+
+== Structure
+The settings folder (`link:variables[SETTINGS_PATH]`) has to following file structure:
+
+.File structure of settings
+[source]
+----
+/settings
+├──/devon
+|  ├──conf
+|  |  ├──variables
+|  |  └──variables.bat
+|  ├──variables
+|  └──variables.bat
+├──/eclipse
+|  ├──/workspace
+|  |  ├──/setup
+|  |  └──/update
+|  ├──lifecycle-mapping-metadata.xml
+|  ├──replacement-properties.properties
+|  └──project.dictionary
+├──/maven
+|  └──settings.xml
+├──/...
+├──/sonarqube
+|  └──/profiles
+|     ├──Devon-C#.xml
+|     ├──...
+|     └──Devon-XML.xml
+└──/vscode
+   └──/workspace
+      ├──/setup
+      ├──/update
+      └──replacement-properties.properties
+----
+
+As you can see the `settings` folder contains sub-folders for tools of the IDE.
+So the `devon` folder contains `variables[.bat]` files for the link:configuration[] of your environment.
+Further, for the IDEs such as `eclipse` or `vscode` the according folders contain the templates to manage the workspace via link:configurator[configurator].
+
+== Configuration Philosophy
+Different tools and configuration files require a different handling:
+
+* Where suitable we directly use these configurations from your `settings` (e.g. for `devon/variables[.bat]`, `eclipse/lifecycle-mapping-metadata.xml`, or `eclipse/project.dictionary`).
+* Some configurations need user-specific customization so the `settings` only contain a template that is copied to the actual configuration file location during link:setup[] (if no such file already exists). This e.g. applies to `maven/settings.xml` (that is copied to `conf/.m2`).
+* Other configurations need to be imported manually. To avoid manual steps and simplify usage we try to automate as much as possible. This currently applies to `sonarqube` profiles but will be automated with https://github.com/devonfw/sonar-devon-plugin[sonar-devon-plugin] in the future.
+* For tools with complex configuration structures like link:eclipse[], IntelliJ, or link:vscode[] we provide a smart mechanism via our link:configurator[].
 
 == Customize Settings
-You can easily customize the settings for the requirements of your project. There should be one person in a project repsonsible for this. Many tools simply provide as simple configuration mechanism so the provided configuration is directly used from your locally checked out repository. For more complex tools consult the following sections.
+You can easily customize these settings for the requirements of your project. We suggest that one team member is repsonsible to ensure that everything stays consistent and works.
 
-=== Eclipse Settings
-Eclipse stores its information in a `.metadata` folder of your workspace. Unfortunately this is a complex mixture of different file-formats and aspects such as temporary data and valuable configuration as well for project specific settings as for developer specific UI custom tweaks.
-
-Therefore the settings provide templates for the eclipse workspace. These are merged with your existing settings so only the settings that should be managed by `devon-ide` are touched and the user can customize other settings in Eclipse to his personal needs.
-As described in the link:guide-usage[usage] you can setup or update all your Eclipse workspaces by just invoking the script `update-all-workspaces`.
-
-In the folder `settings/eclipse/workspace` you will find the following sub-folders:
-
-* `setup` +
-Contains settings that should be configured when a new workspace is initializes. After that the user remains control over these settings.
-* `update` +
-Contains settings that are overridden with every update. These settings are enforced for every developer in the project (workspace encoding, code formatter, etc. should be identical for all developers in the project).
-
-Now, if you want to modify any of these settings, you can find the proper template in these folders and modify it accordingly. Many fundamental settings for Eclipse can be found in the sub-folder `.metadata/.plugins/org.eclipse.core.runtime/.settings`.
-
-However, you need a deeper understanding of the Eclipse workspace layout for this approach. To simplify this for you there is an easier way for settings that are already managed (e.g. if you want to modify code-style, compiler/javadoc warnings, etc.):
-
-* Simply setup and start your IDE as described in link:guide-usage[usage].
-* In Eclipse use the `Preferences` dialog to perform the desired changes and confirm.
-* Shut down your Eclipse.
-* Run the script located in `scripts/update-eclipse-workspace-settings` of your _project directory_.
-* Check the diff of your settings and verify that only desired changes have been made.
-* Commit the changes.
+You may also create new sub-folders in `settings` and put individual things according to your needs. E.g. you could add scripts for https://addons.mozilla.org/de/firefox/addon/greasemonkey[greasemonkey] or https://chrome.google.com/webstore/detail/tampermonkey[tampermonkey], as well as scripts for your database or whatever may be useful and worth to share in your team. However, to share and maintain knowledge we recommend to use a wiki.
