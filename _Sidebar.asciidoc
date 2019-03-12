@@ -2,6 +2,7 @@
 * link:features[]
 * link:setup[download & setup]
 * link:usage[]
+* link:structure[]
 * link:cli[command line interface]
 * link:varibales[]
 * link:script-package[]
