@@ -20,3 +20,6 @@ TL;DR?
 3. run `setup` script
 4. run `eclipse-main` to launch Eclipse or `vscode-main` for Visual Studio code
 5. happy hacking!
+
+== License
+The `devon-ide` is free and open-source. For details read our https://github.com/devonfw/devon-ide/blob/master/TERMS_OF_USE.adoc[TERMS_OF_USE].
