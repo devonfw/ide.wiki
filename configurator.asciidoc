@@ -32,7 +32,7 @@ In other words this means:
 
 == How to customize
 
-Many fundamental settings for Eclipse can be found in the sub-folder `https://github.com/devonfw/devon-ide/tree/master/settings/src/main/settings/eclipse/workspace/update/.metadata/.plugins/org.eclipse.core.runtime/.settings[.metadata/.plugins/org.eclipse.core.runtime/.settings]`. Of course you manually edit these settings with a text editor. However, this requires a lot of knowledge. As we want to provide a great user-experience with `devon-ide` you can also do the following:
+Many fundamental settings for Eclipse can be found in the sub-folder `https://github.com/devonfw/devon-ide/tree/master/settings/src/main/settings/eclipse/workspace/update/.metadata/.plugins/org.eclipse.core.runtime/.settings[.metadata/.plugins/org.eclipse.core.runtime/.settings]`. Of course you could manually edit these settings with a text editor. However, this requires a lot of knowledge. As we want to provide a great user-experience with `devon-ide` you can also do the following:
 
 * launch your IDE (e.g. `devon eclipse`).
 * do the desired modification of the configuration within the IDE's GUI (e.g. in Eclipse preferences)
