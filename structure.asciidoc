@@ -7,135 +7,22 @@ The directory layout of your `devon-ide` will look like this:
 .File structure of your devon-ide
 [subs=+macros]
 ----
-/projects (or C:\Projects, etc.)
-└──/my-project ($DEVON_IDE_HOME)
-    ├──/link:conf[]
-    ├──/link:log[]
-    ├──/link:scripts[]
-    ├──/link:settings[]
-    ├──/link:software[]
-    ├──/link:system[]
-    ├──/link:updates[]
-    ├──/link:workspaces[]
-    ├──link:setup[]
-    ├──link:setup[setup.bat]
-    └──link:license[TERMS_OF_USE.adoc]
+/ projects (or C:\Projects, etc.)
+└──/ my-project ($DEVON_IDE_HOME)
+    ├──/ link:conf[]
+    ├──/ link:log[]
+    ├──/ link:scripts[]
+    ├──/ link:settings[]
+    ├──/ link:software[]
+    ├──/ link:system[]
+    ├──/ link:updates[]
+    ├──/ link:workspaces[]
+    ├── link:setup[]
+    ├── link:setup[setup.bat]
+    └── link:license[TERMS_OF_USE.adoc]
 ----
 
-== conf
-This folder contains configurations for your IDE:
-
-.File structure of the conf folder
-[source]
-----
-/conf
-├──/.m2
-│  ├──/repository
-│  │  ├──/ant
-│  │  ├──/...
-│  │  └──/zw
-│  ├──settings-security.xml
-│  └──settings.xml
-├──/.sonar
-├──/...
-└──variables
-----
-
-The `.m2` folder is used for configurations of link:mvn[maven]. It contains the local `repository` folder used as cache for artifacts downloaded and installed by maven (see also https://maven.apache.org/guides/introduction/introduction-to-repositories.html[maven repositories]).
-Further there are two configuration files for maven:
-
-* https://maven.apache.org/settings.html[settings.xml] initialized from a template from your `devon-ide` xref:settings[]. You may customize this to your needs (configuring HTTP proxies, credentails, or other user-specific settings).
-* https://maven.apache.org/guides/mini/guide-encryption.html[settings-security.xml] is auto-generated for you by `devon-ide` with a random password. This should make it easier for `devon-ide` users to use https://maven.apache.org/guides/mini/guide-encryption.html[password encryption] and never add passwords in plain text for better security.
-
-Finally there is a file `variables` for the user-specific link:configuration[] of `devon-ide`.
-
-== log
-The log directory is used to store log files e.g. for the IDE link:configurator[]. You may look here for debug information if something goes wrong.
-
-== scripts
-This directory is the heart of the `devon-ide` and contains the required link:https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts[scripts].
-
-.File structure of the conf folder
-[source]
-----
-/scripts
-├──/command
-│  ├──build
-│  ├──...
-│  └──vscode
-├──devon
-├──devon.bat
-├──environment-project
-├──environment-project.bat
-├──functions
-├──variables
-└──variables.bat
-----
-
-The https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts/command[command] folder contains the link:cli#commandlets[commandlets].
-The https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts/devon[devon] script is the key link:cli[command line interface] for `devon-ide`. For windows there is also https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts/devon.bat[devon.bat] to be used in CMD or PowerShell.
-As the `devon` link:cli[CLI] can be used as global command on your computer from any directory and gets link:install[installed] centrally it aims to be stable, minimal, and leightweight. The key logic to setup the environment variables is therefore in a separate script https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts/environment-project[environment-project] and its Windows variant https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts/environment-project.bat[environment-project.bat] inside this `scripts` folder.
-The file https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts/functions[functions] contains a collection of reusable bash functions. These are sourced and used by the link:cli#commandlets[commandlets].
-Finally the https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts/variables[variables] and its Windows equivalent https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts/variables.bat[variables.bat] contain defaults for the general link:configuration[] of `devon-ide`.
-
-== settings
-The https://github.com/devonfw/devon-ide/tree/master/settings/src/main/settings[settings] folder contains the project specific link:settings[] for link:configuration[] of `devon-ide`. A collaborative project should use `git` to manage these settings and synchronize changes within the team.
-
-.File structure of settings
-[source]
-----
-/settings
-├──/devon
-├──/eclipse
-├──/maven
-├──/...
-├──/sonarqube
-├──/vscode
-├──variables
-└──variables.bat
-----
-
-There are folders with configurations, templates, documentation, etc. for the tools used in your project. So the `maven` folder contains the templates for the `settings.xml` file that is copied to the `conf/.m2` folder on setup (if no such file already exists). You may also put individual things such as scripts for https://addons.mozilla.org/de/firefox/addon/greasemonkey[greasemonkey] or https://chrome.google.com/webstore/detail/tampermonkey[tampermonkey], or for your database or whatever may be useful and worth to share in your team.
-Further, for the IDEs such as `eclipse` or `vscode` the according folders contain the templates to manage the workspace via link:configurator[configurator].
-Finally, the `variables[.bat]` scripts contain the project-level link:configuration[] of `devon-ide`.
-
-== software
-The `software` folder contains the third party tools for your IDE such as link:mvn[maven], link:npm[], link:java[], etc. With respect to the licenses and our https://github.com/devonfw/devon-ide/blob/master/scripts/src/main/resources/TERMS_OF_USE.adoc[TERMS_OF_USE] you may create a custom archive containing a `devon-ide` together with the required software. However, to be platform indepentent and allow lightweight updates the `devon-ide` is capable to download and link:install[] the software automatically for you.
-
-== system
-The link:https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/system[system] folder contains documentation and solutions for operation system specific link:integration[]. Please have a look to get the maximum out of `devon-ide` and become a very efficient power user.
-
-== updates
-The `updates` folder is used for temporary data. This includes extracted archives for installation and updates as well as backups on updates to prevent data loss. If all works fine you may clean this folder to save some kilo- or mega-bytes. Otherwise you can ignore it unless you are looking for a backup after a failed or unplanned upgrade.
-
-== workspaces
-The `workspaces` folder contains folders for your active work. There is a workspace folder `main` dedicated for your primary work. You may do all your work inside the `main` workspace. Also you are free to create any number of additional workspace folders named as you like (e.g. `test`, `release`, `testing`, `my-sub-project`, etc.). Unsing multiple workspaces is especially relevant for Eclipse as each workspace has its own Eclipse instance and configuration.
-
-Within the workspace folder (e.g. `workspaces/main`) you are again free to create sub-folders for (sub-)projects according to your needs. We assume that in most cases you clone git repositories here. The following structure shows an example layout for devonfw:
-
-.File structure of workspaces
-[source]
-----
-/workspaces
-├──/main
-│  ├──/.metadata (Eclipse workspace config)
-│  ├──/CobiGen_Templates
-│  ├──/devon-ide
-│  ├──/devon4j
-│  ├──/my-thai-star
-│  └──/sonar-devon-plugin
-└──/stable
-   ├──/.metadata (Eclipse workspace config)
-   ├──/devon-ide
-   ├──/devon4j
-   └──/sonar-devon-plugin
-----
-
-In the `main` workspace you may find the cloned forks for regular work of `devon4j` as a base to create pull-requests while in the `stable` workspace there is a clone of `devon4j` from the official https://github.com/devonfw/devon4j/[devon4j].
-However this is just an example. Some people like to create separate worksapces for development and maintenance branches with git others just switch between those via `git checkout`.
-
-== setup
-For simplicity and better UX there are scripts `setup` as well as its Windows equivalent `setup.bat` for the initial link:install#setup[setup] of `devon-ide`. You could of cause do the setup manually with the link:cli[CLI] but to get started we wanted to make it as easy as possible for newcomers.
+The elements of the above structure are described in the indivudal sections. As they are hyperlinks you can simply click them to get more details.
 
 == TERMS_OF_USE
 You need to agree with the https://github.com/devonfw/devon-ide/blob/master/TERMS_OF_USE.adoc[TERMS_OF_USE] in order to use `devon-ide`. Everything included out of the box applies to open-source licenses. However, due to the many thrid party components with their licenses and terms we want to make this clear to all our users and be compliant.
