@@ -27,6 +27,14 @@ include::usage[]
 
 <<<<
 
+include::configuration[]
+
+<<<<
+
+include::variables[]
+
+<<<<
+
 include::cli[]
 
 :leveloffset: 2
