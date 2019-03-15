@@ -1,17 +1,15 @@
 :toc:
 toc::[]
-ifdef::env-github[:source-style: listing]
-ifndef::env-github[:source-style: source]
 
 = Structure
 The directory layout of your `devon-ide` will look like this:
 
 .File structure of your devon-ide
-[{source-style},shell,subs="macros+"]
+[{source-style},shell]
 ----
 /projects (or C:\Projects, etc.)
 └──/my-project ($DEVON_IDE_HOME)
-    ├──/link:conf[]
+    ├──/conf
     ├──/log
     ├──/scripts
     ├──/settings
