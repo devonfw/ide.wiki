@@ -8,7 +8,7 @@ The `workspaces` folder contains folders for your active work. There is a worksp
 Within the workspace folder (e.g. `workspaces/main`) you are again free to create sub-folders for (sub-)projects according to your needs. We assume that in most cases you clone git repositories here. The following structure shows an example layout for devonfw:
 
 .File structure of workspaces
-[source]
+[subs=+macros]
 ----
 / workspaces
 ├──/ main
