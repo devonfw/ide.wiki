@@ -1,5 +1,14 @@
-= Devon IDE
-Jörg Hohwiller <joerg.hohwiller@capgemini.com>
+= devon-ide ${project.version}
+The devonfw community
+${project.version}, ${buildtime}: Subtitle {doctitle}
+:description: comprehensive documentation of the devon-ide tool to manage your development tools.
+:sectnums:
+:toc:
+:toc-title: Table of Contents
+ifdef::backend-pdf[]
+:title-logo-image: image:./images/devonfw.png[pdfwidth=5in,align=center]
+endif::[]
+:imagesdir: ./
 
 [preface]
 == Introduction
