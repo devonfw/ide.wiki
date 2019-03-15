@@ -8,7 +8,7 @@ The directory layout of your `devon-ide` will look like this:
 [subs=+macros]
 ----
 / projects (or C:\Projects, etc.)
-└──/ my-project ($DEVON_IDE_HOME)
+└──/ my-project (link:variables[$DEVON_IDE_HOME])
     ├──/ link:conf[]
     ├──/ link:log[]
     ├──/ link:scripts[]
