@@ -8,8 +8,7 @@ to building applications which combine best-in-class frameworks and libraries
 as well as industry proven practices and code conventions.
 It massively speeds up development, reduces risks and helps you to deliver better results.
 
-This document contains the instructions for the tool to setup and maintain the integrated development 
-environment (IDE).
+This document contains the instructions for the tool `devon-ide` to setup and maintain your development tools including your favorite IDE (integrated development environment).
 
 :toc:
 
