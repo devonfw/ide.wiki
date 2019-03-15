@@ -7,7 +7,7 @@ ifndef::env-github[:source-style: source]
 The directory layout of your `devon-ide` will look like this:
 
 .File structure of your devon-ide
-[source,shell,subs="macros+"]
+[{source-style},shell,subs="macros+"]
 ----
 /projects (or C:\Projects, etc.)
 └──/my-project ($DEVON_IDE_HOME)
