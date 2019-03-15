@@ -5,20 +5,20 @@ toc::[]
 This directory is the heart of the `devon-ide` and contains the required link:https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts[scripts].
 
 .File structure of the conf folder
-[source]
+[subs=+macros]
 ----
 /scripts
-├──/command
-│  ├──build
-│  ├──...
-│  └──vscode
-├──devon
-├──devon.bat
-├──environment-project
-├──environment-project.bat
-├──functions
-├──variables
-└──variables.bat
+├──/ https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts/command[command]
+│  ├── link:build[]
+│  ├── link:eclipse[]
+│  └── link:gradle[]
+├── link:devon[devon]
+├── link:devon[devon.bat]
+├── link:environment-project[]
+├── link:environment-project[environment-project.bat]
+├── link:functions[]
+├── link:variables[]
+└── link:variables[variables.bat]
 ----
 
 The https://github.com/devonfw/devon-ide/tree/master/scripts/src/main/resources/scripts/command[command] folder contains the link:cli#commandlets[commandlets].
