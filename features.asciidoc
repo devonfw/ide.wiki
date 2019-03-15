@@ -5,8 +5,8 @@ toc::[]
 
 Every developer needs great tools to work efficient. Setting all this up manually can be tedious and error-prone. Further, different projects may require different versions and configurations of such tools. Especially configurations like code-formatters should be consistent within a project to avoid diff-wars.
 
-The `devon-ide` will solve all these problems. We focus on link:java[] projects using link:eclipse[] and link:mvn[maven] and as well as link:ng[angular] projects using link:vscode[Visual Studio Code] and link:npm[].
-However, also other tools and languages are supported (e.g. link:gradle[]) or can be easily integrated as link:cli#commandlet[commandlet]. 
+The `devon-ide` will solve all these problems. We focus on link:java[java] projects using link:eclipse[Eclipse] and link:mvn[maven] and as well as link:ng[angular] projects using link:vscode[Visual Studio Code] and link:npm[npm].
+However, also other tools and languages are supported (e.g. link:gradle[gradle]) or can be easily integrated as link:cli#commandlet[commandlet]. 
 
 Here are the features we can offer for you with `devon-ide`:
 
