@@ -1,6 +1,7 @@
 * link:Home[]
 * link:features[]
 * link:setup[download & setup]
+* link:license[]
 * link:usage[]
 * link:structure[]
 * link:cli[command line interface]
@@ -13,4 +14,3 @@
 * link:advanced-tooling[]
 * link:eclipse-plugins[]
 * link:sonar-qube[SonarQube and devonfw]
-* https://github.com/devonfw/devon-ide/blob/master/TERMS_OF_USE.adoc[License]
