@@ -5,7 +5,7 @@
   <parent>
     <groupId>com.devonfw.tools</groupId>
     <artifactId>devon-docgen</artifactId>
-    <version>1.0.0</version>
+    <version>2.0.0</version>
   </parent>
   <groupId>com.devonfw.ide</groupId>
   <artifactId>devon-ide-doc</artifactId>
@@ -14,7 +14,7 @@
   <name>Documentation for devon-ide (Integrated Development Environment)</name>
 
   <properties>
-    <docgen.wiki.page>Devon-IDE</docgen.wiki.page>
+    <docgen.wiki.page>devon-ide-doc</docgen.wiki.page>
   </properties>
 
   <!-- run "mvn package" and get the PDF result in target/generated-docs/*.pdf -->
