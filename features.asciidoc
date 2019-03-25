@@ -72,7 +72,7 @@ Now you might ask:
 
 * But I use Windows/Linux/MacOS/...? - works on all platforms!
 * But how about Windows CMD or Power-Shell? - works!
-* But what if I use cygwin or git-base on windows? - works!
+* But what if I use cygwin or git-bash on windows? - works!
 * But I love to use ConEmu or Commander? - works with full integration!
 * How about MacOS Terminal or iTerm2? - works with full integration!
 * But I use zsh? - works!
