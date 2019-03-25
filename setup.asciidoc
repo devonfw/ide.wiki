@@ -6,7 +6,7 @@ toc::[]
 == Prerequisites
 We try to make it as simple as possible for you. However, there are some minimal prerequesites:
 
-* You need to have a tool to extract `*.tgz` files (`tar` and `gzip`). On Windows use https://www.7-zip.org/[7zip]. On all other platforms this comes out of the box.
+* You need to have a tool to extract `*.tar.gz` files (`tar` and `gzip`). On Windows use https://www.7-zip.org/[7zip]. On all other platforms this comes out of the box.
 * You need to have https://git-scm.com[git] installed. On Windows download and install from  https://git-scm.com/download/win[here]. This also ships with `bash` and `curl` on Windows what also is required and should be present on all other platforms.
 
 == Download
