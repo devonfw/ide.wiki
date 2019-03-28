@@ -5,10 +5,7 @@ toc::[]
 
 Every developer needs great tools to work efficient. Setting all this up manually can be tedious and error-prone. Further, different projects may require different versions and configurations of such tools. Especially configurations like code-formatters should be consistent within a project to avoid diff-wars.
 
-The `devon-ide` will solve all these problems. We focus on link:java[java] projects using link:eclipse[Eclipse] and link:mvn[maven] and as well as link:ng[angular] projects using link:vscode[Visual Studio Code] and link:npm[npm].
-However, also other tools and languages are supported (e.g. link:gradle[gradle]) or can be easily integrated as link:cli#commandlet[commandlet]. 
-
-Here are the features we can offer for you with `devon-ide`:
+The `devon-ide` will solve all these problems. Here are the features we can offer for you with `devon-ide`:
 
 * *Efficient* +
 Setup your IDE within minutes tailored for the requirements of your project.
@@ -29,6 +26,29 @@ Have as many instances of the `devon-ide` "link:setup[installed]" on your machin
 Support working with different link:workspace[]s on different branches. Create and update new workspaces with few clicks. See the workspace name in the title-bar of your IDE so you do not get confused and work on the right branch.
 * *Free* +
 The `devon-ide` is free just like everything from http://devonfw.com[devonfw]. See https://github.com/devonfw/devon-ide/blob/master/TERMS_OF_USE.adoc[TERMS_OF_USE] for details.
+
+== IDEs
+We support the following IDEs:
+
+* link:eclipse[Eclipse]
+* link:vscode[Visual Studio Code]
+* link:intellij[IntelliJ]
+
+== Platforms
+We support the following platforms:
+
+* link:java[java] (see also https://github.com/devonfw/devon4j/wiki[devon4j])
+* link:cs[C#] (see https://devon4net.github.io/[devon4net])
+* link:node[node].js and link:ng[angular] (see https://github.com/devonfw/devon4ng/wiki[devon4ng])
+
+== Build-Systems
+We support the following build-systems:
+
+* link:mvn[maven]
+* link:npm[npm]
+* link:gradle[gradle]
+
+However, also other IDEs, platforms, or tools can be easily integrated as link:cli#commandlet[commandlet]. 
 
 == Motiviation
 
