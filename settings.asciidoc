@@ -47,7 +47,7 @@ The settings folder (`link:variables[SETTINGS_PATH]`) has to following file stru
 
 As you can see the `settings` folder contains sub-folders for tools of the IDE.
 So the `devon` folder contains `variables[.bat]` files for the link:configuration[] of your environment.
-Further, for the IDEs such as `eclipse` or `vscode` the according folders contain the templates to manage the workspace via link:configurator[configurator].
+Further, for the IDEs such as link:eclipse[] or link:vscode[] the according folders contain the templates to manage the workspace via our link:configurator[].
 
 == Configuration Philosophy
 Different tools and configuration files require a different handling:
