@@ -6,3 +6,10 @@ toc::[]
 The `eclipse` commandlet allows to install, configure, and launch the https://eclipse.org/[Eclipse IDE].
 To launch Eclipse for your current workspace and devon-ide installation simply run:
 `devon eclipse`
+
+ setup              setup Eclipse (install and verify)
+ run | start        launch Eclipse IDE (default if no argument is given)
+ ws-up[date]        update eclipse workspace
+ ws-re[verse]       reverse merge changes from workspace into settings
+ ws-reverse-add     reverse merge adding new properties
+ create-script      create eclipse-main script if not already exists
