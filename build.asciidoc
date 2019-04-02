@@ -8,3 +8,5 @@ It will auto-detect your build-system (via existence of files like `pom.xml`, `p
 So `devon build` allows users to build any project without bothering about the build-system. Further specific build options can be configured per projects what allows `devon build` to be a universal part of every _definition of done_. Before pushing your changes simply always run the following command to verify the build:
 
 `devon build`
+
+You may also supply additional arguments as `devon build «args»`. This will simply delegate these arguments to the detected build command (e.g. call `mvn «args»`).
