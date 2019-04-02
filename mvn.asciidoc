@@ -3,4 +3,13 @@ toc::[]
 
 = mvn
 
-The `mvn` commandlet ...
+The `mvn` commandlet allows to install, configure, and launch https://maven.apache.org/[maven]. It is similar to https://github.com/takari/maven-wrapper[maven-wrapper] and https://github.com/dansomething/mdub[mdub].
+The arguments (`devon mvn «args»`) are explained by the following table:
+
+.Usage of `devon mvn`
+[options="header"]
+|=======================
+|*Argument(s)*   |*Meaning*
+|`setup`         |setup Maven (install and verify), link:configuration[configurable] via `MAVEN_VERSION`
+|`«args»`        |run maven with the given arguments (`«args»`)
+|=======================
