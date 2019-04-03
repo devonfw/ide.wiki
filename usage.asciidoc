@@ -3,7 +3,7 @@ toc::[]
 
 = Usage
 
-This section explains you how to use the `devon-ide`. We assume you have successfully link:install[instealled] it first.
+This section explains you how to use the `devon-ide`. We assume you have successfully link:install[installed] it first.
 
 == Developer Usage
 As a developer you are supported to setup your IDE within minutes. Only a minimum number of manual steps is required.
