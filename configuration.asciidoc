@@ -16,7 +16,7 @@ The `devon-ide` aims to be highly configurable and flexible. The configuration o
 The `devon.properties` files allow to define environment variables in a simple and OS independent way:
 
 * `# comments begin with a hash sign (#) and are ignored`
-* `variable_name=variable_value`
+* `variable_name=variable_value with space etc.`
 * `variable_name=${predefined_variable}/folder_name`
 +
 variable values can refer to other variables that are already defined what will be resolved to their value. You have to used `${...}` syntax to make it work on all platforms (never use `%...%`, `$...`, or `$(...)` syntax in `devon.properties` files).
@@ -27,7 +27,11 @@ this will unset the specified variable
 * `variable_name=~/some/path/and.file`
 +
 tilde is resolved to your personal home directory on any OS including windows.
+* `array_variable=(value1 value2 value3)`
++
+This will only work properly in `bash` worlds but as no arrays are used in CMD world of `devon-ide` it does not hurt on windows.
 * Please never suround values with quotes (`var="value"`)
+* This format is similar to Java `*.properties` but does not support advanced features as unicode literals, multi-lined values, etc.
 
 In order to know what to configure have a look at the available link:variables[].
 
