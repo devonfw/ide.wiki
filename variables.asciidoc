@@ -24,7 +24,6 @@ Please note that we are trying to minimize any potential side-effect from `devon
 |`ECLIPSE_VMARGS`|`-Xms128M -Xmx768M -XX:MaxPermSize=256M`|JVM options for Eclipse
 |`ECLIPSE_PLUGINS`|`-`|Array with "update site URLs" and "feature groups" to cusomize required link:eclipse#plugins[eclipse plugins].
 |`«TOOL»_VERSION`|`-`|The version of the tool `«TOOL»` to install and use (e.g. `ECLIPSE_VERSION` or `MAVEN_VERSION`).
+|`«TOOL»_BUILD_OPTS`|e.g.`clean install`|The arguments provided to the build-tool `«TOOL»` in order to run a build.
+|`«TOOL»_RELEASE_OPTS`|e.g.`clean deploy -Dchangelist= -Pdeploy`|The arguments provided to the build-tool `«TOOL»` in order to perform a release build.
 |=======================
-
-To see the truth from the code also have a look 
-https://github.com/devonfw/devon-ide/blob/master/scripts/src/main/resources/scripts/variables[here].
