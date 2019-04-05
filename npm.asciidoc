@@ -13,7 +13,7 @@ The arguments (`devon npm «args»`) are explained by the following table:
 |*Argument(s)*             |*Meaning*
 |                          |run default build, link:configuration[configurable] via `NPM_BUILD_OPTS`
 |`setup`                   |setup NPM (install and verify), link:configuration[configurable] via `NPM_VERSION`
-|`get-version`             |Print the version of your current project. Will consolidate the version for multi-module projects ignoring `dev[-SNAPSHOT]` versions and fail on mixed versions.
+|`get-version`             |Print the version of your current project.
 |`set-version` «nv» [«cv»] |Set the version of your current project to `«nv»` (assuming your current version is `«cv»`).
 |`check-top-level-project` |Check if you are running on a top-level project or fail if in a module or no NPM project at all.
 |release                   |Start a clean deploy release build, link:configuration[configurable] via `NPM_RELEASE_OPTS`
