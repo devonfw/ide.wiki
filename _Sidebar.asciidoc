@@ -5,7 +5,7 @@
 * link:usage[]
 * link:structure[]
 * link:cli[command line interface]
-* link:varibales[]
+* link:variables[]
 * link:configuration[]
 * link:scripts[]
 * link:settings[]
