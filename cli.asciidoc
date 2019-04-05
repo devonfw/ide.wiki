@@ -21,32 +21,6 @@ devon-ide has environment variables have been set for /projects/my-project
 /projects/my-project/software/java
 --------
 
-== Help
-The `devon` command has a build in help. To get started just type `devon help`.
-
-[source,bash]
---------
-[/]$ devon help
-usage: devon [command [args]]
-Setup devonfw IDE environment and optionally lauch commands.
-Current version of devon-scripts is 3.0.0-SNAPSHOT
-
-Commands:
- help
- build
- eclipse
- gradle
- ide
- java
- mvn
- ng
- release
- vscode
-
-For further details use:
-devon help <command>
---------
-
 == Commandlets
 The `devon` command supports a plugable set of _commandlets_. Such commandlet is provided as first argument to the devon command and my take additional arguments:
 
@@ -59,8 +33,16 @@ The following commandlets are currently available:
 * link:build[]
 * link:eclipse[]
 * link:gradle[]
+* link:help[]
 * link:ide[]
+* link:intellij[]
 * link:java[]
+* link:jenkins[]
 * link:mvn[]
 * link:ng[]
+* link:node[]
+* link:npm[]
 * link:release[]
+* link:sonar[]
+* link:vscode[]
+* link:yarn[]
