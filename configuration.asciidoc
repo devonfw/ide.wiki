@@ -11,6 +11,24 @@ The `devon-ide` aims to be highly configurable and flexible. The configuration o
 3. `https://github.com/devonfw/devon-ide/blob/master/settings/src/main/settings/devon/devon.properties[settings/devon.properties]` (`$SETTINGS_PATH/devon.properties`) - project specific configurations from link:settings[].
 4. `https://github.com/devonfw/devon-ide/blob/master/settings/src/main/settings/devon/conf/devon.properties[conf/devon.properties]` - user specific configurations (e.g. `M2_REPO=~/.m2/repository`). During setup this file is created by copying a template from `$SETTINGS_PATH/devon/conf/devon.properties`.
 
+== devon.properties
+
+The `devon.properties` files allow to define environment variables in a simple and OS independent way:
+
+* `# comments begin with a hash sign (#) and are ignored`
+* `variable_name=variable_value`
+* `variable_name=${predefined_variable}/folder_name`
++
+variable values can refer to other variables that are already defined what will be resolved to their value. You have to used `${...}` syntax to make it work on all platforms (never use `%...%`, `$...`, or `$(...)` syntax in `devon.properties` files).
+* `export exported_variable=this value will be exported in bash, in windows CMD the export prefix is ignored`
+* `variable_name=`
++
+this will unset the specified variable
+* `variable_name=~/some/path/and.file`
++
+tilde is resolved to your personal home directory on any OS including windows.
+* Please never suround values with quotes (`var="value"`)
+
 In order to know what to configure have a look at the available link:variables[].
 
 Please only tweak configurations that you need to change and take according responsibility. Flexibiltiy comes with some price. Of course you can break everything if you do the wrong things.
