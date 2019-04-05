@@ -55,15 +55,31 @@ include::eclipse[]
 
 include::gradle[]
 
+include::help[]
+
 include::ide[]
 
+include::intellij[]
+
 include::java[]
+
+include::jenkins[]
 
 include::mvn[]
 
 include::ng[]
 
+include::node[]
+
+include::npm[]
+
+include::release[]
+
+include::sonar[]
+
 include::vscode[]
+
+include::yarn[]
 
 :leveloffset: 1
 
