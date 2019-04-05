@@ -27,8 +27,8 @@ This directory is the heart of the `devon-ide` and contains the required link:ht
 │  └── link:yarn[]
 ├── link:devon[devon]
 ├── link:devon[devon.bat]
-├── link:environment-project[]
-├── link:environment-project[environment-project.bat]
+├── link:configuration[environment-project]
+├── link:configuration[environment-project.bat]
 ├── link:functions[]
 ├── link:configuration[devon.properties]
 ----
