@@ -18,11 +18,11 @@ The settings folder (`link:variables[SETTINGS_PATH]`) has to following file stru
 ----
 /settings
 ├──/devon
-|  ├──conf
-|  |  ├──variables
-|  |  └──variables.bat
-|  ├──variables
-|  └──variables.bat
+|  ├──/conf
+|  |  ├──/.m2
+|  |  |  ...
+|  |  └──devon.properties
+|  └──devon.properties
 ├──/eclipse
 |  ├──/workspace
 |  |  ├──/setup
