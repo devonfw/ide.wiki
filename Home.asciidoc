@@ -11,7 +11,7 @@ For further details visit the following links:
 
 * link:features[features & motivation]
 * link:setup[download & setup]
-* link:usage[]
+* link:usage[usage]
 
 TL;DR?
 
@@ -22,4 +22,4 @@ TL;DR?
 5. happy hacking!
 
 == License
-The `devon-ide` is free and open-source. For details read our https://github.com/devonfw/devon-ide/blob/master/TERMS_OF_USE.adoc[TERMS_OF_USE].
+The `devon-ide` is free and open-source. For details read our https://github.com/devonfw/ide/blob/master/TERMS_OF_USE[TERMS_OF_USE].
