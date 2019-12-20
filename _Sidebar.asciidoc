@@ -2,7 +2,7 @@
 * link:features[features]
 * link:setup[download & setup]
 * link:usage[usage]
-* link:license[license]
+* link:LICENSE[license]
 * link:structure[structure]
 * link:cli[command line interface]
 * link:variables[variables]
