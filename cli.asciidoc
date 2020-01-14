@@ -31,6 +31,7 @@ Technically a commandlet is a bash script located in `$DEVON_IDE_HOME/scripts/co
 The following commandlets are currently available:
 
 * link:build[build]
+* link:cobigen[cobigen]
 * link:eclipse[eclipse]
 * link:gradle[gradle]
 * link:help[help]
