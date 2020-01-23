@@ -1,36 +1,15 @@
-= devonfw ide
+= devonfw-ide
 
-== Integrated Development Environment
+include::devonfw-ide-introduction.asciidoc[leveloffset=1]
 
-include::Home[leveloffset=2]
+<<<<
 
-include::features[leveloffset=2]
+include::devonfw-ide-usage.asciidoc[leveloffset=1]
 
-include::setup[leveloffset=2]
+<<<<
 
-include::usage[leveloffset=2]
+include::devonfw-ide-advanced.asciidoc[leveloffset=1]
 
-include::structure[leveloffset=2]
+<<<<
 
-include::cli[leveloffset=2]
-
-include::variables[leveloffset=2]
-
-include::configuration[leveloffset=2]
-
-include::scripts[leveloffset=2]
-
-include::settings[leveloffset=2]
-
-include::software[leveloffset=2]
-
-include::integration[leveloffset=2]
-
-include::advanced-tooling[leveloffset=2]
-
-include::eclipse-plugins[leveloffset=2]
-
-=== License
-
-The `devonfw-ide` is open-source software and can be used free (also commercially).
-To use it you need to agree with this https://github.com/devonfw/ide/blob/master/documentation/LICENSE.asciidoc[license].
+include::devonfw-ide-support.asciidoc[leveloffset=1]
