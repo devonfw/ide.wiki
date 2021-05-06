@@ -47,6 +47,7 @@ The following commandlets are currently available:
 * link:ide[ide]
 * link:intellij[intellij]
 * link:ionic[ionic]
+* link:jasypt[jasypt]
 * link:java[java]
 * link:jenkins[jenkins]
 * link:mvn[mvn]
