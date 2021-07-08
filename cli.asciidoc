@@ -41,6 +41,7 @@ The following commandlets are currently available:
 
 * link:build[build]
 * link:cobigen[cobigen]
+* link:docker[docker]
 * link:eclipse[eclipse]
 * link:gradle[gradle]
 * link:help[help]
@@ -50,6 +51,7 @@ The following commandlets are currently available:
 * link:jasypt[jasypt]
 * link:java[java]
 * link:jenkins[jenkins]
+* link:kubernetes[kubernetes]
 * link:mvn[mvn]
 * link:ng[ng]
 * link:node[node]
