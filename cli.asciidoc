@@ -54,6 +54,7 @@ The following commandlets are currently available:
 * link:cobigen[cobigen]
 * link:docker[docker]
 * link:eclipse[eclipse]
+* link:graalvm[graalvm]
 * link:gradle[gradle]
 * link:help[help]
 * link:ide[ide]
