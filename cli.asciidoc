@@ -70,5 +70,6 @@ The following commandlets are currently available:
 * link:npm[npm]
 * link:release[release]
 * link:sonar[sonar]
+* link:terraform[terraform]
 * link:vscode[vscode]
 * link:yarn[yarn]

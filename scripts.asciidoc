@@ -29,6 +29,7 @@ This directory is the heart of the `devonfw-ide` and contains the required link:
 │  ├── link:project[project]
 │  ├── link:release[release]
 │  ├── link:sonar[sonar]
+│  ├── link:terraform[terraform]
 │  ├── link:vscode[vscode]
 │  └── link:yarn[yarn]
 ├── link:cli[devon]
