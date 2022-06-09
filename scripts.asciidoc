@@ -13,6 +13,7 @@ This directory is the heart of the `devonfw-ide` and contains the required link:
 │  ├── link:az[az]
 │  ├── link:build[build]
 │  ├── link:docker[docker]
+│  ├── link:dotnet[dotnet]
 │  ├── link:eclipse[eclipse]
 │  ├── link:graalvm[graalvm]
 │  ├── link:gradle[gradle]

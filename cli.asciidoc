@@ -55,6 +55,7 @@ The following commandlets are currently available:
 * link:build[build]
 * link:cobigen[cobigen]
 * link:docker[docker]
+* link:dotnet[dotnet]
 * link:eclipse[eclipse]
 * link:graalvm[graalvm]
 * link:gradle[gradle]
