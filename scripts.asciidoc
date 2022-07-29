@@ -31,6 +31,7 @@ This directory is the heart of the `devonfw-ide` and contains the required link:
 │  ├── link:node[node]
 │  ├── link:npm[npm]
 │  ├── link:project[project]
+│  ├── link:python[python]
 │  ├── link:release[release]
 │  ├── link:sonar[sonar]
 │  ├── link:terraform[terraform]
