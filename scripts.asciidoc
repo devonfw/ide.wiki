@@ -30,6 +30,7 @@ This directory is the heart of the `devonfw-ide` and contains the required link:
 │  ├── link:ng[ng]
 │  ├── link:node[node]
 │  ├── link:npm[npm]
+│  ├── link:oc[oc]
 │  ├── link:project[project]
 │  ├── link:python[python]
 │  ├── link:release[release]
