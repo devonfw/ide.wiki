@@ -78,6 +78,7 @@ The following commandlets are currently available:
 * link:oc[oc]
 * link:python[python]
 * link:pip[pip]
+* link:quarkus[quarkus]
 * link:release[release]
 * link:sonar[sonar]
 * link:terraform[terraform]
