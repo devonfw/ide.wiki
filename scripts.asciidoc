@@ -40,6 +40,7 @@ This directory is the heart of the `devonfw-ide` and contains the required link:
 │  ├── link:pip[pip]
 │  ├── link:quarkus[quarkus]
 │  ├── link:release[release]
+│  ├── link:rewrite[rewrite]
 │  ├── link:sonar[sonar]
 │  ├── link:terraform[terraform]
 │  ├── link:vscode[vscode]

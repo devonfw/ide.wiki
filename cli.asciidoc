@@ -81,6 +81,7 @@ The following commandlets are currently available:
 * link:pip[pip]
 * link:quarkus[quarkus]
 * link:release[release]
+* link:rewrite[rewrite]
 * link:sonar[sonar]
 * link:terraform[terraform]
 * link:vscode[vscode]
