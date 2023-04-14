@@ -70,6 +70,8 @@ The following commandlets are currently available:
 * link:jasypt[jasypt]
 * link:java[java]
 * link:jenkins[jenkins]
+* link:kotlinc[kotlinc]
+* link:kotlinc-native[kotlinc-native]
 * link:kubectl[kubectl]
 * link:lazydocker[lazydocker]
 * link:mvn[mvn]
